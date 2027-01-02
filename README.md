@@ -402,7 +402,7 @@
 * [Understanding Signal.forwardTo](http://zkessin.github.io/elm-examples-blog//examples/2016/01/07/understanding-Signal.forwardTo.html)
 * [Learning FP the hard way: Experiences on the Elm language](https://gist.github.com/ohanhi/0d3d83cf3f0d7bbea9db)
 * [Architecture in Elm](https://gist.github.com/evancz/2b2ba366cae1887fe621)
-* [Switching from imperative to functional programming with games in Elm](https://github.com/Dobiasd/articles/blob/master/switching_from_imperative_to_functional_programming_with_games_in_Elm.md) ⭐ 1,582 | 🐛 0 | 🌐 Python | 📅 2026-01-01
+* [Switching from imperative to functional programming with games in Elm](https://github.com/Dobiasd/articles/blob/master/switching_from_imperative_to_functional_programming_with_games_in_Elm.md) ⭐ 1,581 | 🐛 0 | 🌐 Python | 📅 2026-01-01
 * [How Elm made our work better](http://futurice.com/blog/elm-in-the-real-world)
 * [Elm for the Frontend, Right Now](https://bendyworks.com/elm-frontend-right-now)
 * [Introduction to ML in Elm](https://www.classes.cs.uchicago.edu/archive/2015/winter/22300-1/lectures/IntroML.html)
@@ -435,23 +435,23 @@
 
 ## Awesome
 
-* [Awesome Elixir - A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things](https://github.com/h4cc/awesome-elixir) ⭐ 13,164 | 🐛 46 | 🌐 Elixir | 📅 2025-10-12
-* [Awesome Scala - A community driven list of useful Scala libraries, frameworks and software](https://github.com/lauris/awesome-scala) ⭐ 9,272 | 🐛 14 | 🌐 Python | 📅 2024-09-20
-* [Awesome Elm - A curated list of useful Elm tutorials, libraries and software. Inspired by awesome list](https://github.com/isRuslan/awesome-elm) ⭐ 3,697 | 🐛 4 | 📅 2026-07-21
-* [Awesome Haskell - A collection of awesome Haskell links, frameworks, libraries and software. Inspired by awesome projects line](https://github.com/krispo/awesome-haskell) ⭐ 3,274 | 🐛 17 | 🌐 Python | 📅 2026-08-03
-* [Awesome Clojure - A curated list of awesome Clojure libraries and resources](https://github.com/razum2um/awesome-clojure) ⭐ 2,854 | 🐛 0 | 🌐 Clojure | 📅 2026-11-27
-* [Awesome Functional Python - A curated list of awesome things related to functional programming in Python](https://github.com/sfermigier/awesome-functional-python) ⭐ 2,566 | 🐛 8 | 📅 2026-11-30
-* [Awesome F# - A curated list of awesome F# frameworks, libraries, software and resources](https://github.com/fsprojects/awesome-fsharp) ⭐ 1,443 | 🐛 7 | 🌐 F# | 📅 2026-11-07
+* [Awesome Elixir - A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things](https://github.com/h4cc/awesome-elixir) ⭐ 13,154 | 🐛 60 | 🌐 Elixir | 📅 2025-10-12
+* [Awesome Scala - A community driven list of useful Scala libraries, frameworks and software](https://github.com/lauris/awesome-scala) ⭐ 9,276 | 🐛 17 | 🌐 Python | 📅 2024-09-20
+* [Awesome Elm - A curated list of useful Elm tutorials, libraries and software. Inspired by awesome list](https://github.com/isRuslan/awesome-elm) ⭐ 3,698 | 🐛 5 | 📅 2026-12-09
+* [Awesome Haskell - A collection of awesome Haskell links, frameworks, libraries and software. Inspired by awesome projects line](https://github.com/krispo/awesome-haskell) ⭐ 3,275 | 🐛 20 | 🌐 Python | 📅 2026-08-03
+* [Awesome Clojure - A curated list of awesome Clojure libraries and resources](https://github.com/razum2um/awesome-clojure) ⭐ 2,858 | 🐛 4 | 🌐 Clojure | 📅 2026-11-27
+* [Awesome Functional Python - A curated list of awesome things related to functional programming in Python](https://github.com/sfermigier/awesome-functional-python) ⭐ 2,566 | 🐛 10 | 📅 2026-11-30
+* [Awesome F# - A curated list of awesome F# frameworks, libraries, software and resources](https://github.com/fsprojects/awesome-fsharp) ⭐ 1,445 | 🐛 9 | 🌐 F# | 📅 2026-12-25
 * [Awesome PureScript - A curation of awesome PureScript libraries, resources and shiny things](https://github.com/passy/awesome-purescript) ⭐ 486 | 🐛 9 | 📅 2022-11-30
-* [Awesome Haskell - A curated list of awesome Haskell frameworks, libraries and software](https://github.com/uhub/awesome-haskell) ⭐ 477 | 🐛 0 | 📅 2026-11-21
-* [Awesome Coq - A curated list of awesome Coq frameworks, libraries and software](https://github.com/uhub/awesome-coq) ⭐ 236 | 🐛 0 | 📅 2026-11-15
+* [Awesome Haskell - A curated list of awesome Haskell frameworks, libraries and software](https://github.com/uhub/awesome-haskell) ⭐ 479 | 🐛 0 | 📅 2026-12-25
+* [Awesome Coq - A curated list of awesome Coq frameworks, libraries and software](https://github.com/uhub/awesome-coq) ⭐ 237 | 🐛 0 | 📅 2026-12-19
 
 ***
 
 ## Books
 
-* [Mostly adequate guide to FP (in javascript)](https://github.com/MostlyAdequate/mostly-adequate-guide) ⭐ 23,815 | 🐛 92 | 🌐 JavaScript | 📅 2024-09-17
-* [A book about functional programming in JavaScript](https://github.com/getify/functional-light-js) ⭐ 16,716 | 🐛 27 | 🌐 JavaScript | 📅 2023-12-26
+* [Mostly adequate guide to FP (in javascript)](https://github.com/MostlyAdequate/mostly-adequate-guide) ⭐ 23,800 | 🐛 97 | 🌐 JavaScript | 📅 2024-09-17
+* [A book about functional programming in JavaScript](https://github.com/getify/functional-light-js) ⭐ 16,714 | 🐛 27 | 🌐 JavaScript | 📅 2023-12-26
 * [Functional Javascript Workshop (console based tutorial)](https://github.com/timoxley/functional-javascript-workshop) ⭐ 2,031 | 🐛 83 | 🌐 JavaScript | 📅 2020-10-08
 * [Mostly adequate guide to FP (in javascript) - russian version](https://github.com/MostlyAdequate/mostly-adequate-guide-ru) ⭐ 1,225 | 🐛 6 | 🌐 JavaScript | 📅 2023-05-04
 * [Functional Reactive Programming](https://www.manning.com/books/functional-reactive-programming)
@@ -506,33 +506,33 @@
 
 ## Resources
 
-* [A book series on JavaScript](https://github.com/getify/You-Dont-Know-JS) ⭐ 184,848 | 🐛 2 | 📅 2026-10-31
-* [functional-programming-jargon - Jargon from the functional programming world in simple terms](https://github.com/hemanth/functional-programming-jargon) ⭐ 18,748 | 🐛 28 | 🌐 JavaScript | 📅 2026-10-04
+* [A book series on JavaScript](https://github.com/getify/You-Dont-Know-JS) ⭐ 184,809 | 🐛 2 | 📅 2026-10-31
+* [functional-programming-jargon - Jargon from the functional programming world in simple terms](https://github.com/hemanth/functional-programming-jargon) ⭐ 18,761 | 🐛 26 | 🌐 JavaScript | 📅 2027-01-01
 * [Learn Haskell](https://github.com/bitemyapp/learnhaskell) ⭐ 8,031 | 🐛 13 | 🌐 Makefile | 📅 2026-07-20
-* [A curated list of awesome functional programming stuff in js](https://github.com/stoeffel/awesome-fp-js) ⭐ 6,033 | 🐛 1 | 📅 2026-01-15
-* [Code, exercises, answers, and hints to go along with the book "Functional Programming in Scala"](https://github.com/fpinscala/fpinscala) ⭐ 5,884 | 🐛 129 | 🌐 Scala | 📅 2024-12-11
-* [Building a modern functional compiler from first principles](https://github.com/sdiehl/write-you-a-haskell) ⭐ 3,496 | 🐛 22 | 🌐 Rust | 📅 2026-12-02
-* [Awesome Haskell](https://github.com/krispo/awesome-haskell) ⭐ 3,274 | 🐛 17 | 🌐 Python | 📅 2026-08-03
-* [Functional Programming concepts, examples and patterns illustrated in Haskell, Ocaml and Python](https://github.com/caiorss/Functional-Programming) ⭐ 2,690 | 🐛 9 | 🌐 Haskell | 📅 2019-08-06
-* [A puzzle game written on purescript](https://github.com/sharkdp/cube-composer) ⭐ 2,056 | 🐛 10 | 🌐 PureScript | 📅 2026-10-11
+* [A curated list of awesome functional programming stuff in js](https://github.com/stoeffel/awesome-fp-js) ⭐ 6,034 | 🐛 2 | 📅 2026-01-15
+* [Code, exercises, answers, and hints to go along with the book "Functional Programming in Scala"](https://github.com/fpinscala/fpinscala) ⭐ 5,890 | 🐛 129 | 🌐 Scala | 📅 2024-12-11
+* [Building a modern functional compiler from first principles](https://github.com/sdiehl/write-you-a-haskell) ⭐ 3,509 | 🐛 22 | 🌐 Rust | 📅 2026-12-27
+* [Awesome Haskell](https://github.com/krispo/awesome-haskell) ⭐ 3,275 | 🐛 20 | 🌐 Python | 📅 2026-08-03
+* [Functional Programming concepts, examples and patterns illustrated in Haskell, Ocaml and Python](https://github.com/caiorss/Functional-Programming) ⭐ 2,691 | 🐛 9 | 🌐 Haskell | 📅 2019-08-06
+* [A puzzle game written on purescript](https://github.com/sharkdp/cube-composer) ⭐ 2,060 | 🐛 10 | 🌐 PureScript | 📅 2026-10-11
 * [functional-javascript-workshop - a functional javascript workshop. No libraries required (i.e. no underscore), just ES5](https://github.com/timoxley/functional-javascript-workshop) ⭐ 2,031 | 🐛 83 | 🌐 JavaScript | 📅 2020-10-08
 * [functional-frontend-architecture - A functional frontend framework.](https://github.com/paldepind/functional-frontend-architecture) ⭐ 1,434 | 🐛 9 | 🌐 JavaScript | 📅 2019-07-02
-* [Simple examples to help you understand ES6](https://github.com/sgaurav/understanding-es6) ⭐ 1,113 | 🐛 9 | 🌐 JavaScript | 📅 2016-12-15
-* [An overview of Elm syntax and features](https://github.com/izdi/elm-cheat-sheet) ⭐ 948 | 🐛 2 | 🌐 Elm | 📅 2018-04-27
-* [Visual programming meets Haskell](https://github.com/viskell/viskell) ⭐ 677 | 🐛 22 | 🌐 Java | 📅 2017-04-19
+* [Simple examples to help you understand ES6](https://github.com/sgaurav/understanding-es6) ⭐ 1,112 | 🐛 9 | 🌐 JavaScript | 📅 2016-12-15
+* [An overview of Elm syntax and features](https://github.com/izdi/elm-cheat-sheet) ⭐ 949 | 🐛 2 | 🌐 Elm | 📅 2018-04-27
+* [Visual programming meets Haskell](https://github.com/viskell/viskell) ⭐ 676 | 🐛 22 | 🌐 Java | 📅 2017-04-19
 * [FP101x - Functional Programming MOOC 2015 Content Repository](https://github.com/fptudelft/FP101x-Content-2015) ⭐ 514 | 🐛 0 | 🌐 Haskell | 📅 2015-12-20
-* [Code Samples Functional Programming in JavaScript, Manning 2016](https://github.com/luijar/functional-programming-js) ⭐ 482 | 🐛 5 | 🌐 JavaScript | 📅 2018-12-09
-* [A list of functional javascript resources](https://github.com/jkup/functional-javascript) ⭐ 395 | 🐛 1 | 📅 2022-09-02
-* [Source code for blog post Journey from procedural to reactive JavaScript with stops](https://github.com/bahmutov/javascript-journey) ⭐ 331 | 🐛 4 | 🌐 JavaScript | 📅 2016-08-04
+* [Code Samples Functional Programming in JavaScript, Manning 2016](https://github.com/luijar/functional-programming-js) ⭐ 481 | 🐛 5 | 🌐 JavaScript | 📅 2018-12-09
+* [A list of functional javascript resources](https://github.com/jkup/functional-javascript) ⭐ 396 | 🐛 1 | 📅 2022-09-02
+* [Source code for blog post Journey from procedural to reactive JavaScript with stops](https://github.com/bahmutov/javascript-journey) ⭐ 330 | 🐛 4 | 🌐 JavaScript | 📅 2016-08-04
 * [Functional Programming Resources In JavaScript](https://github.com/busypeoples/functional-programming-javascript) ⭐ 300 | 🐛 2 | 📅 2020-10-01
-* [js-funcional - A Cookbook for writing FP in JavaScript using ES6](https://github.com/js-functional/js-funcional) ⭐ 253 | 🐛 2 | 🌐 JavaScript | 📅 2023-09-07
+* [js-funcional - A Cookbook for writing FP in JavaScript using ES6](https://github.com/js-functional/js-funcional) ⭐ 252 | 🐛 2 | 🌐 JavaScript | 📅 2023-09-07
 * [Community driven Elm guide for JS people](https://github.com/elm-guides/elm-for-js) ⭐ 226 | 🐛 3 | 📅 2019-08-30
-* [Total functional programming (ESFP)](https://github.com/mietek/total-functional-programming) ⭐ 192 | 🐛 0 | 📅 2019-02-15
-* [Dependent Object Types (DOT)](https://github.com/namin/dot) ⭐ 165 | 🐛 0 | 📅 2016-09-08
-* [djinn - Generate Haskell code from a type](https://github.com/augustss/djinn) ⭐ 153 | 🐛 3 | 🌐 Haskell | 📅 2025-02-21
-* [The official supporting materials repository for LambdaConf 2015](https://github.com/degoes-consulting/lambdaconf-2015) ⭐ 90 | 🐛 1 | 🌐 JavaScript | 📅 2015-05-29
+* [Total functional programming (ESFP)](https://github.com/mietek/total-functional-programming) ⭐ 193 | 🐛 0 | 📅 2019-02-15
+* [Dependent Object Types (DOT)](https://github.com/namin/dot) ⭐ 164 | 🐛 0 | 📅 2016-09-08
+* [djinn - Generate Haskell code from a type](https://github.com/augustss/djinn) ⭐ 152 | 🐛 3 | 🌐 Haskell | 📅 2025-02-21
+* [The official supporting materials repository for LambdaConf 2015](https://github.com/degoes-consulting/lambdaconf-2015) ⭐ 89 | 🐛 1 | 🌐 JavaScript | 📅 2015-05-29
+* [Collection of examples on places where Elm is different to Haskell](https://github.com/eeue56/haskell-to-elm) ⭐ 67 | 🐛 0 | 📅 2017-02-05
 * [Formalization of the Dependent Object Types (DOT) calculus](https://github.com/samuelgruetter/dot-calculus) ⭐ 67 | 🐛 0 | 🌐 Coq | 📅 2022-08-30
-* [Collection of examples on places where Elm is different to Haskell](https://github.com/eeue56/haskell-to-elm) ⭐ 66 | 🐛 0 | 📅 2017-02-05
 * [Archive the best resources surrounding the functional programming paradigm for Javascript developers](https://github.com/radiovisual/functional-programming-resources) ⭐ 59 | 🐛 0 | 📅 2017-11-22
 * [Kickstart your web development with Elm](https://github.com/eeue56/elm-for-web-developers) ⭐ 55 | 🐛 0 | 📅 2016-01-25
 * [cor - The Language of the Web](https://github.com/yosbelms/cor) ⭐ 53 | 🐛 0 | 🌐 JavaScript | 📅 2017-06-15
@@ -772,30 +772,30 @@
 
 ***
 
-* [**async** - Async utilities for node and the browser](https://github.com/caolan/async) ⭐ 28,122 | 🐛 52 | 🌐 JavaScript | 📅 2026-12-01
-* [**fantasy-land** - Specification for interoperability of common algebraic structures in JavaScript](https://github.com/fantasyland/fantasy-land) ⭐ 10,246 | 🐛 37 | 🌐 JavaScript | 📅 2024-11-10
+* [**async** - Async utilities for node and the browser](https://github.com/caolan/async) ⭐ 28,104 | 🐛 56 | 🌐 JavaScript | 📅 2026-12-01
+* [**fantasy-land** - Specification for interoperability of common algebraic structures in JavaScript](https://github.com/fantasyland/fantasy-land) ⭐ 10,242 | 🐛 37 | 🌐 JavaScript | 📅 2024-11-10
 * [**este** - Dev stack and starter kit for functional and universal React web apps](https://github.com/este/este) ⚠️ Archived
-* [**Sugar** - A Javascript library for working with native objects](https://github.com/andrewplummer/Sugar) ⭐ 4,500 | 🐛 96 | 🌐 JavaScript | 📅 2024-06-13
+* [**Sugar** - A Javascript library for working with native objects](https://github.com/andrewplummer/Sugar) ⭐ 4,497 | 🐛 98 | 🌐 JavaScript | 📅 2024-06-13
 * [**sanctuary** - Refuge from unsafe JavaScript](https://github.com/plaid/sanctuary) ⭐ 3,044 | 🐛 36 | 🌐 JavaScript | 📅 2024-11-10 [official site](http://sanctuary.js.org)
-* [**Fluture** - A complete Fantasy Land compatible Future library](https://github.com/Avaq/Fluture) ⭐ 2,489 | 🐛 12 | 🌐 JavaScript | 📅 2024-04-22
+* [**Fluture** - A complete Fantasy Land compatible Future library](https://github.com/Avaq/Fluture) ⭐ 2,487 | 🐛 12 | 🌐 JavaScript | 📅 2024-04-22
 * [**js-csp** - Communicating sequential processes for Javascript (like Clojurescript core.async, or Go)](https://github.com/ubolonton/js-csp) ⭐ 2,313 | 🐛 36 | 🌐 JavaScript | 📅 2022-07-20
 * [**asyncawait** - Callback heaven for Node.js with async/await](https://github.com/yortus/asyncawait) ⭐ 1,892 | 🐛 8 | 🌐 TypeScript | 📅 2022-04-28
-* [**linq** - linq.js - LINQ for JavaScript library](https://github.com/mihaifm/linq) ⭐ 1,724 | 🐛 19 | 🌐 JavaScript | 📅 2024-05-19
+* [**linq** - linq.js - LINQ for JavaScript library](https://github.com/mihaifm/linq) ⭐ 1,723 | 🐛 19 | 🌐 JavaScript | 📅 2024-05-19
 * [**transducers.js** - A small library for generalized transformation of data (inspired by Clojure's transducers)](https://github.com/jlongster/transducers.js) ⭐ 1,721 | 🐛 21 | 🌐 JavaScript | 📅 2017-06-12
-* [**purify** - Functional programming library for TypeScript focusing on ADTs](https://github.com/gigobyte/purify) ⭐ 1,603 | 🐛 4 | 🌐 TypeScript | 📅 2025-12-16
+* [**purify** - Functional programming library for TypeScript focusing on ADTs](https://github.com/gigobyte/purify) ⭐ 1,603 | 🐛 5 | 🌐 TypeScript | 📅 2025-12-16
 * [**transducers-js** - A high performance Transducers implementation for JavaScript](https://github.com/cognitect-labs/transducers-js) ⚠️ Archived
 * [**Crocks - A collection of well known Monadic Containers for your utter enjoyment.**](https://github.com/evilsoft/crocks) ⭐ 1,593 | 🐛 68 | 🌐 JavaScript | 📅 2023-01-06
 * [**ramda-fantasy** - Fantasy-Land compatible types for easy integration with Ramda.js](https://github.com/ramda/ramda-fantasy) ⭐ 1,496 | 🐛 21 | 🌐 JavaScript | 📅 2022-01-31
 * [**trine** - A utility library for modern JavaScript](https://github.com/jussi-kalliokoski/trine) ⭐ 1,408 | 🐛 24 | 🌐 JavaScript | 📅 2020-01-09
 * [**partial.lenses** - Partial lenses is a comprehensive, high-performance optics library for JavaScript](https://github.com/calmm-js/partial.lenses) ⭐ 921 | 🐛 23 | 🌐 JavaScript | 📅 2021-11-18
 * [**linq.ts** - LinQ for TypeScript](https://github.com/kutyel/linq.ts) ⭐ 879 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01
-* [**streamjs** - Lazy Object Streaming Pipeline for JavaScript](https://github.com/winterbe/streamjs) ⭐ 851 | 🐛 0 | 🌐 JavaScript | 📅 2017-08-19
+* [**streamjs** - Lazy Object Streaming Pipeline for JavaScript](https://github.com/winterbe/streamjs) ⭐ 850 | 🐛 0 | 🌐 JavaScript | 📅 2017-08-19
 * [**1-liners** - Functional tools that couldn’t be simpler](https://github.com/1-liners/1-liners) ⭐ 798 | 🐛 28 | 🌐 JavaScript | 📅 2023-04-16
-* [**static-land** - Specification for common algebraic types in JavaScript based on Fantasy Land](https://github.com/rpominov/static-land) ⭐ 776 | 🐛 11 | 🌐 JavaScript | 📅 2019-10-29
-* [**contra** - Asynchronous flow control with a functional taste to it](https://github.com/bevacqua/contra) ⭐ 774 | 🐛 2 | 🌐 JavaScript | 📅 2024-03-16
+* [**static-land** - Specification for common algebraic types in JavaScript based on Fantasy Land](https://github.com/rpominov/static-land) ⭐ 775 | 🐛 11 | 🌐 JavaScript | 📅 2019-10-29
+* [**contra** - Asynchronous flow control with a functional taste to it](https://github.com/bevacqua/contra) ⭐ 772 | 🐛 2 | 🌐 JavaScript | 📅 2024-03-16
 * [**daggy** - Library for creating tagged constructors](https://github.com/puffnfresh/daggy) ⭐ 706 | 🐛 2 | 🌐 JavaScript | 📅 2021-07-19
 * [**neo-async** - Neo-Async is thought to be used as a drop-in replacement for Async, it almost fully covers its functionality and runs faster](https://github.com/suguru03/neo-async) ⭐ 656 | 🐛 15 | 🌐 JavaScript | 📅 2022-12-02
-* [**fkit** - A functional programming toolkit for JavaScript](https://github.com/nullobject/fkit) ⭐ 579 | 🐛 2 | 🌐 JavaScript | 📅 2021-08-31
+* [**fkit** - A functional programming toolkit for JavaScript](https://github.com/nullobject/fkit) ⭐ 578 | 🐛 2 | 🌐 JavaScript | 📅 2021-08-31
 * [**lodash-fp** - lodash with auto-curried iteratee-first data-last methods](https://github.com/lodash/lodash-fp) ⚠️ Archived
 * [**kneden** - Transpile ES7 async/await to vanilla ES6 Promise chains: a Babel plugin](https://github.com/marten-de-vries/kneden) ⚠️ Archived
 * [**async-to-gen** - Transform async functions to generator functions with speed and simplicity](https://github.com/leebyron/async-to-gen) ⭐ 505 | 🐛 0 | 🌐 JavaScript | 📅 2018-02-15
@@ -810,17 +810,17 @@
 * [**nodent** - Asynchronous Javascript language extensions](https://github.com/MatAtBread/nodent) ⭐ 287 | 🐛 3 | 🌐 JavaScript | 📅 2020-09-02
 * [**f** - Implementing native versions of Haskell functions according to JavaScript ES6 standards](https://github.com/casualjs/f) ⭐ 286 | 🐛 2 | 🌐 JavaScript | 📅 2016-08-20
 * [**creed** - Sophisticated and functionally-minded async with advanced features: coroutines, promises, ES2015 iterables, fantasy-land](https://github.com/briancavalier/creed) ⭐ 275 | 🐛 16 | 🌐 JavaScript | 📅 2018-05-29
-* [**sanctuary-type-classes** - Standard library for Fantasy Land](https://github.com/sanctuary-js/sanctuary-type-classes) ⭐ 237 | 🐛 3 | 🌐 JavaScript | 📅 2024-11-10
+* [**sanctuary-type-classes** - Standard library for Fantasy Land](https://github.com/sanctuary-js/sanctuary-type-classes) ⭐ 236 | 🐛 3 | 🌐 JavaScript | 📅 2024-11-10
 * [**kewler** - Simple functional and immutable color manipulation library](https://github.com/adriantoine/kewler) ⭐ 229 | 🐛 3 | 🌐 JavaScript | 📅 2017-07-01
 * [**adt.js** - Algebraic data types for Javascript](https://github.com/natefaubion/adt.js) ⚠️ Archived
 * [**lenses** - Composable kmett style lenses](https://github.com/DrBoolean/lenses) ⭐ 216 | 🐛 3 | 🌐 JavaScript | 📅 2015-09-28
-* [**ramda-lens** - Lens library built on ramda](https://github.com/ramda/ramda-lens) ⭐ 183 | 🐛 4 | 🌐 JavaScript | 📅 2017-06-13
+* [**ramda-lens** - Lens library built on ramda](https://github.com/ramda/ramda-lens) ⭐ 184 | 🐛 4 | 🌐 JavaScript | 📅 2017-06-13
 * [**maryamyriameliamurphies.js** - A library of Haskell-style morphisms ported to ES2015 JavaScript using Babel](https://github.com/sjsyrek/maryamyriameliamurphies.js) ⭐ 181 | 🐛 19 | 🌐 JavaScript | 📅 2017-05-27
-* [**burrido** - Do-notation for JavaScript](https://github.com/pelotom/burrido) ⭐ 179 | 🐛 1 | 🌐 JavaScript | 📅 2017-04-19
-* [**freeky** - Free monad Collection](https://github.com/DrBoolean/freeky) ⭐ 176 | 🐛 7 | 🌐 JavaScript | 📅 2018-04-13
+* [**burrido** - Do-notation for JavaScript](https://github.com/pelotom/burrido) ⭐ 180 | 🐛 1 | 🌐 JavaScript | 📅 2017-04-19
+* [**freeky** - Free monad Collection](https://github.com/DrBoolean/freeky) ⭐ 175 | 🐛 7 | 🌐 JavaScript | 📅 2018-04-13
 * [**futurize** - Turn callback-style functions or promises into futures](https://github.com/futurize/futurize) ⭐ 145 | 🐛 29 | 🌐 JavaScript | 📅 2017-05-24
 * [**csp** - CSP/Actor/Transducer Experiments](https://github.com/phuu/csp) ⚠️ Archived
-* [**immutagen** - A library for simulating immutable generators in JavaScript](https://github.com/pelotom/immutagen) ⭐ 127 | 🐛 1 | 🌐 JavaScript | 📅 2019-07-19
+* [**immutagen** - A library for simulating immutable generators in JavaScript](https://github.com/pelotom/immutagen) ⭐ 128 | 🐛 1 | 🌐 JavaScript | 📅 2019-07-19
 * [**fantasy-lenses** - Composable, immutable getters and setters](https://github.com/fantasyland/fantasy-lenses) ⚠️ Archived
 * [**barely-functional** - tiny (2.7kb) functional programming library using native es5/6 operations](https://github.com/cullophid/barely-functional) ⭐ 105 | 🐛 0 | 🌐 JavaScript | 📅 2017-10-26
 * [**imlazy** - Functional, declarative, immutable and lazy as you like](https://github.com/benji6/imlazy) ⭐ 105 | 🐛 7 | 🌐 JavaScript | 📅 2026-04-02
@@ -828,7 +828,7 @@
 * [**transduce** - JavaScript transducers](https://github.com/transduce/transduce) ⭐ 93 | 🐛 8 | 🌐 JavaScript | 📅 2016-11-20
 * [**jabz** - Powerful and practical abstractions for JavaScript and TypeScript. Functors, Monads, Traversables and all that jazz](https://github.com/paldepind/jabz) ⭐ 89 | 🐛 6 | 🌐 TypeScript | 📅 2018-06-06
 * [**underarm** - Transducers Inspired by Underscore](https://github.com/kevinbeaty/underarm) ⭐ 87 | 🐛 0 | 🌐 JavaScript | 📅 2016-02-02
-* [**optics** - This library is an implementation of profunctor optics using JS, heavily influenced by the PureScript Profunctor Lenses and Kmett's Lens libraries.](https://github.com/flunc/optics) ⭐ 87 | 🐛 1 | 🌐 JavaScript | 📅 2016-05-05
+* [**optics** - This library is an implementation of profunctor optics using JS, heavily influenced by the PureScript Profunctor Lenses and Kmett's Lens libraries.](https://github.com/flunc/optics) ⭐ 86 | 🐛 1 | 🌐 JavaScript | 📅 2016-05-05
 * [**culljs** - Functional javascript for adults - no cushions included](https://github.com/culljs/culljs) ⭐ 74 | 🐛 2 | 🌐 JavaScript | 📅 2017-01-03
 * [**udon** - Practical functional programming in JavaScript](https://github.com/beastaugh/udon) ⭐ 71 | 🐛 0 | 🌐 JavaScript | 📅 2012-08-29
 * [**fantasydo** - Do-notation for javascript fantasy land](https://github.com/russellmcc/fantasydo) ⭐ 64 | 🐛 0 | 🌐 JavaScript | 📅 2014-01-18
@@ -841,7 +841,7 @@
 * [**redash** - Compact library for writing performant functional JavaScript](https://github.com/davezuko/redash) ⚠️ Archived
 * [**conjs** - a featured fork of mori, with core.async included](https://github.com/jcouyang/conjs) ⭐ 29 | 🐛 0 | 🌐 Clojure | 📅 2016-03-23
 * [**asyncp** - Port of the async library to use Promises](https://github.com/jgornick/asyncp) ⭐ 28 | 🐛 2 | 🌐 JavaScript | 📅 2016-10-13
-* [**asyncbox** - A collection of ES7 async/await utilities](https://github.com/jlipps/asyncbox) ⭐ 27 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-18
+* [**asyncbox** - A collection of ES7 async/await utilities](https://github.com/jlipps/asyncbox) ⭐ 27 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-18
 * [**monadic** - Do-notation and Monads for JavaScript](https://github.com/five-eleven/monadic) ⚠️ Archived
 * [**monad-transformers** - Practical monad transformers for JS](https://github.com/boris-marinov/monad-transformers) ⭐ 26 | 🐛 0 | 🌐 JavaScript | 📅 2016-12-27
 * [**pure-random** - A purely functional random number generator](https://github.com/Risto-Stevcev/pure-random) ⭐ 26 | 🐛 0 | 🌐 JavaScript | 📅 2016-03-06
@@ -889,7 +889,7 @@
 * [**cali** - A JavaScript utility library with a functional programming flavor](https://github.com/jedirandy/cali)
 * [**QIO** - Purely functional effect management library for Typescript.](https://qio.netlify.com)
 
-### [Livescript](https://github.com/gkz/LiveScript) ⭐ 2,374 | 🐛 174 | 🌐 LiveScript | 📅 2024-03-05
+### [Livescript](https://github.com/gkz/LiveScript) ⭐ 2,373 | 🐛 174 | 🌐 LiveScript | 📅 2024-03-05
 
 ***
 
@@ -900,8 +900,8 @@
 
 ***
 
-* [**Frege** - is a Haskell for the JVM. It brings purely functional programing to the Java platform.](https://github.com/Frege/frege) ⭐ 3,713 | 🐛 44 | 🌐 Frege | 📅 2026-07-11
-* [**functionaljava** - Functional programming in Java](https://github.com/functionaljava/functionaljava) ⭐ 1,619 | 🐛 32 | 🌐 Java | 📅 2023-04-25
+* [**Frege** - is a Haskell for the JVM. It brings purely functional programing to the Java platform.](https://github.com/Frege/frege) ⭐ 3,718 | 🐛 44 | 🌐 Frege | 📅 2026-07-11
+* [**functionaljava** - Functional programming in Java](https://github.com/functionaljava/functionaljava) ⭐ 1,621 | 🐛 32 | 🌐 Java | 📅 2023-04-25
 * [**Jinq** - LINQ-style queries for Java 8](https://github.com/my2iu/Jinq) ⭐ 660 | 🐛 36 | 🌐 Java | 📅 2025-06-08
 * [**linq4j** - A port of LINQ (Language-Integrated Query) to Java](https://github.com/julianhyde/linq4j) ⭐ 380 | 🐛 3 | 🌐 Java | 📅 2023-12-17
 * [**yeti** - Functional programming language for JVM](https://github.com/mth/yeti) ⭐ 253 | 🐛 16 | 🌐 Java | 📅 2026-09-26
@@ -909,35 +909,35 @@
 * [**TotallyLazy** - A complete functional environment for Java](http://totallylazy.com)
 * [**Vavr** - (formerly called Javaslang) object-functional library that runs with Java 8+](https://www.vavr.io/)
 
-### [Clojure](https://github.com/clojure/clojure) ⭐ 10,994 | 🐛 0 | 🌐 Java | 📅 2026-12-02/[ClojureScript](https://github.com/clojure/clojurescript) ⭐ 9,392 | 🐛 8 | 🌐 Clojure | 📅 2026-11-30
+### [Clojure](https://github.com/clojure/clojure) ⭐ 11,017 | 🐛 0 | 🌐 Java | 📅 2026-12-30/[ClojureScript](https://github.com/clojure/clojurescript) ⭐ 9,397 | 🐛 9 | 🌐 Clojure | 📅 2026-12-30
 
 ***
 
-* [**jank** - A statically typed functional programming language](https://github.com/jeaye/jank) ⭐ 3,419 | 🐛 94 | 🌐 C++ | 📅 2026-12-01
-* [**lux** - The Lux Programming Language](https://github.com/LuxLang/lux) ⭐ 1,750 | 🐛 0 | 🌐 Emacs Lisp | 📅 2026-11-16
+* [**jank** - A statically typed functional programming language](https://github.com/jeaye/jank) ⭐ 3,498 | 🐛 102 | 🌐 C++ | 📅 2027-01-01
+* [**lux** - The Lux Programming Language](https://github.com/LuxLang/lux) ⭐ 1,754 | 🐛 0 | 🌐 Emacs Lisp | 📅 2026-12-04
 * [**cats** - Category Theory and Algebraic abstractions for Clojure and ClojureScript](https://github.com/funcool/cats) ⭐ 970 | 🐛 33 | 🌐 Clojure | 📅 2025-03-20
 
-### [ClojureScript](https://github.com/clojure/clojurescript) ⭐ 9,392 | 🐛 8 | 🌐 Clojure | 📅 2026-11-30
+### [ClojureScript](https://github.com/clojure/clojurescript) ⭐ 9,397 | 🐛 9 | 🌐 Clojure | 📅 2026-12-30
 
 ***
 
-* [**re-frame** - A Reagent Framework For Writing SPAs, in Clojurescript](https://github.com/Day8/re-frame) ⭐ 5,544 | 🐛 23 | 🌐 Clojure | 📅 2026-05-05
+* [**re-frame** - A Reagent Framework For Writing SPAs, in Clojurescript](https://github.com/Day8/re-frame) ⭐ 5,543 | 🐛 22 | 🌐 Clojure | 📅 2026-05-05
 
-### [Scala](https://github.com/scala/scala) ⭐ 14,546 | 🐛 49 | 🌐 Scala | 📅 2026-12-02
+### [Scala](https://github.com/scala/scala) ⭐ 14,507 | 🐛 49 | 🌐 Scala | 📅 2026-12-24
 
 ***
 
-* [**scalaz** - An extension to the core Scala library for functional programming](https://github.com/scalaz/scalaz) ⭐ 4,671 | 🐛 158 | 🌐 Scala | 📅 2026-12-03
+* [**scalaz** - An extension to the core Scala library for functional programming](https://github.com/scalaz/scalaz) ⭐ 4,668 | 🐛 160 | 🌐 Scala | 📅 2026-12-31
 * [**macroid** - A modular functional UI language for Android](https://github.com/macroid/macroid) ⚠️ Archived
 * [**Structures** - Functional type classes for Scala](https://github.com/mpilquist/Structures) ⚠️ Archived
 * [**rillit** - Boilerplate-free Functional Lenses for Scala 2.10](https://github.com/akisaarinen/rillit) ⭐ 91 | 🐛 2 | 🌐 Scala | 📅 2014-08-12
 * [**cats** - Lightweight, modular, and extensible library for functional programming](https://github.com/non/cats) ⭐ 29 | 🐛 0 | 🌐 Scala | 📅 2017-09-03
 
-### [Kotlin](https://github.com/JetBrains/kotlin) ⭐ 53,752 | 🐛 563 | 🌐 Kotlin | 📅 2026-12-03
+### [Kotlin](https://github.com/JetBrains/kotlin) ⭐ 53,761 | 🐛 605 | 🌐 Kotlin | 📅 2027-01-01
 
 ***
 
-* [**funKTionale** - Functional constructs for Kotlin](https://github.com/MarioAriasC/funKTionale) ⭐ 913 | 🐛 11 | 🌐 Kotlin | 📅 2019-12-19
+* [**funKTionale** - Functional constructs for Kotlin](https://github.com/MarioAriasC/funKTionale) ⭐ 912 | 🐛 11 | 🌐 Kotlin | 📅 2019-12-19
 * [**Forge** - Functional style JSON parsing written in Kotlin](https://github.com/kittinunf/Forge) ⭐ 130 | 🐛 1 | 🌐 Kotlin | 📅 2022-01-14
 * [**funktional** - Kotlin monads](https://github.com/mplatvoet/funktional) ⭐ 10 | 🐛 0 | 🌐 Kotlin | 📅 2016-04-29
 * [**Arrow** - Functional programming library, which adds patterns, type classes and more](http://arrow-kt.io/)
@@ -947,8 +947,8 @@
 
 ***
 
-* [**FSharpPlus** - A complete and extensible base library for F#.](https://github.com/gusty/FSharpPlus) ⭐ 943 | 🐛 69 | 🌐 F# | 📅 2026-08-12
-* [**FSharpx.Extras** - Functional programming and other utilities](https://github.com/fsprojects/FSharpx.Extras) ⭐ 697 | 🐛 10 | 🌐 F# | 📅 2025-12-20
+* [**FSharpPlus** - A complete and extensible base library for F#.](https://github.com/gusty/FSharpPlus) ⭐ 943 | 🐛 75 | 🌐 F# | 📅 2026-12-27
+* [**FSharpx.Extras** - Functional programming and other utilities](https://github.com/fsprojects/FSharpx.Extras) ⭐ 698 | 🐛 10 | 🌐 F# | 📅 2025-12-20
 * [**Streams** - A lightweight F#/C# library for efficient functional-style pipelines on streams of data](https://github.com/nessos/Streams) ⭐ 383 | 🐛 12 | 🌐 F# | 📅 2020-05-22
 * [**freya** - Functional-first web stack, including an HTTP finite state machine, built on top of OWIN](https://github.com/freya-fs/freya) ⚠️ Archived
 * [**chiron** - Functional JSON library for F#](https://github.com/xyncro/chiron) ⭐ 172 | 🐛 28 | 🌐 F# | 📅 2018-10-10
@@ -959,11 +959,11 @@
 * [**micron** - A minimalistic pure functional programming language](https://github.com/jonathanvdc/micron) ⭐ 2 | 🐛 0 | 🌐 F# | 📅 2016-05-19
 * [**ReactFSharp** - Proof of concept demo implementing a React like declarative UI API for F# on top of RX](https://github.com/bordoley/ReactFSharp) ⭐ 0 | 🐛 0 | 🌐 F# | 📅 2016-08-02
 
-### [C#](https://github.com/dotnet/roslyn) ⭐ 20,806 | 🐛 6,854 | 🌐 C# | 📅 2026-12-02
+### [C#](https://github.com/dotnet/roslyn) ⭐ 20,826 | 🐛 6,896 | 🌐 C# | 📅 2026-12-31
 
 ***
 
-* [**language-ext** - C# functional language extensions and 'Erlang like' concurrency system](https://github.com/louthy/language-ext) ⭐ 7,085 | 🐛 19 | 🌐 C# | 📅 2026-10-09
+* [**language-ext** - C# functional language extensions and 'Erlang like' concurrency system](https://github.com/louthy/language-ext) ⭐ 7,088 | 🐛 19 | 🌐 C# | 📅 2026-10-09
 * [**csharp-probability-monad** - A probabilistic programming framework for C#](https://github.com/joashc/csharp-probability-monad) ⭐ 97 | 🐛 2 | 🌐 C# | 📅 2019-10-27
 * [**Ramda.NET** - Practical functional C# port from Ramda.js](https://github.com/sagifogel/Ramda.NET) ⭐ 22 | 🐛 0 | 🌐 C# | 📅 2018-04-04
 * [**monadsharp** - A collection of monads for C# that provide some functional programming flavor](https://github.com/kallanreed/monadsharp) ⭐ 1 | 🐛 0 | 🌐 C# | 📅 2016-05-21
@@ -974,8 +974,8 @@
 
 ***
 
-* [**Argo** - Functional JSON parsing library for Swift](https://github.com/thoughtbot/Argo) ⭐ 3,464 | 🐛 10 | 🌐 Swift | 📅 2021-09-24
-* [**Swiftz** - Functional programming in Swift](https://github.com/typelift/Swiftz) ⭐ 3,313 | 🐛 12 | 🌐 Swift | 📅 2022-06-30
+* [**Argo** - Functional JSON parsing library for Swift](https://github.com/thoughtbot/Argo) ⭐ 3,462 | 🐛 10 | 🌐 Swift | 📅 2021-09-24
+* [**Swiftz** - Functional programming in Swift](https://github.com/typelift/Swiftz) ⭐ 3,312 | 🐛 12 | 🌐 Swift | 📅 2022-06-30
 * [**Interstellar** - Simple and lightweight Functional Reactive Coding in Swift for the rest of us](https://github.com/JensRavens/Interstellar) ⚠️ Archived
 * [**Prelude** - Swift µframework of simple functional programming tools](https://github.com/robrix/Prelude) ⭐ 408 | 🐛 3 | 🌐 Swift | 📅 2018-07-19
 * [**SwiftSequence** - A μframework of extensions for SequenceType in Swift 2.0, inspired by Python's itertools, Haskell's standard library, and other things](https://github.com/oisdk/SwiftSequence) ⭐ 373 | 🐛 1 | 🌐 Swift | 📅 2016-10-22
@@ -992,55 +992,55 @@
 
 ***
 
-* [**toolz** - A functional standard library for Python](https://github.com/pytoolz/toolz) ⭐ 5,162 | 🐛 159 | 🌐 Python | 📅 2026-10-07
-* [**funcy** - A fancy and practical functional tools](https://github.com/Suor/funcy) ⭐ 3,508 | 🐛 29 | 🌐 Python | 📅 2026-10-26
-* [**fn.py** - Functional programming in Python: implementation of missing features to enjoy FP](https://github.com/kachayev/fn.py) ⭐ 3,364 | 🐛 33 | 🌐 Python | 📅 2022-08-30
+* [**toolz** - A functional standard library for Python](https://github.com/pytoolz/toolz) ⭐ 5,168 | 🐛 179 | 🌐 Python | 📅 2026-10-07
+* [**funcy** - A fancy and practical functional tools](https://github.com/Suor/funcy) ⭐ 3,509 | 🐛 57 | 🌐 Python | 📅 2026-12-09
+* [**fn.py** - Functional programming in Python: implementation of missing features to enjoy FP](https://github.com/kachayev/fn.py) ⭐ 3,363 | 🐛 33 | 🌐 Python | 📅 2022-08-30
 * [**f** - Functional stuff for Python](https://github.com/igrishaev/f) ⭐ 118 | 🐛 1 | 🌐 Python | 📅 2016-07-30
 * [**pyMonet** - High abstract library for functional programming. Contains algebraic data structures known from Haskell or Scala](https://github.com/przemyslawjanpietrzak/pyMonet) ⭐ 36 | 🐛 4 | 🌐 Python | 📅 2026-04-13
 * [**Coconut** - Simple, elegant, Pythonic functional programming](http://coconut-lang.org/)
 
-### [PHP](https://github.com/php/php-src) ⭐ 41,890 | 🐛 2,501 | 🌐 C | 📅 2026-12-03
+### [PHP](https://github.com/php/php-src) ⭐ 42,063 | 🐛 2,615 | 🌐 C | 📅 2027-01-01
 
 ***
 
-* [**functional-php** - Primitives for functional programming in PHP](https://github.com/lstrojny/functional-php) ⭐ 1,979 | 🐛 16 | 🌐 PHP | 📅 2026-03-21
+* [**functional-php** - Primitives for functional programming in PHP](https://github.com/lstrojny/functional-php) ⭐ 1,977 | 🐛 16 | 🌐 PHP | 📅 2026-03-21
 * [**Pinq** - PHP Integrated Query, a real LINQ library for PHP](https://github.com/TimeToogo/Pinq) ⚠️ Archived
-* [**YaLinqo** - Yet Another LINQ to Objects for PHP](https://github.com/Athari/YaLinqo) ⭐ 449 | 🐛 13 | 🌐 PHP | 📅 2025-10-19
+* [**YaLinqo** - Yet Another LINQ to Objects for PHP](https://github.com/Athari/YaLinqo) ⭐ 448 | 🐛 13 | 🌐 PHP | 📅 2025-10-19
 * [**Non-standard PHP library (NSPL)** - Compact functional programming oriented code and more](https://github.com/ihor/Nspl) ⭐ 372 | 🐛 5 | 🌐 PHP | 📅 2022-05-30
 * [**pramda** - Practical Functional Programming in PHP](https://github.com/kapolos/pramda) ⭐ 242 | 🐛 6 | 🌐 PHP | 📅 2018-06-10
-* [**ginq** - LINQ to Object inspired DSL for PHP](https://github.com/akanehara/ginq) ⭐ 190 | 🐛 6 | 🌐 PHP | 📅 2022-06-30
+* [**ginq** - LINQ to Object inspired DSL for PHP](https://github.com/akanehara/ginq) ⭐ 189 | 🐛 6 | 🌐 PHP | 📅 2022-06-30
 * [**prelude** - Functional library for PHP](https://github.com/sergiors/prelude) ⭐ 47 | 🐛 1 | 🌐 PHP | 📅 2018-03-16
 
-### [Rust](https://github.com/rust-lang/rust) ⭐ 122,560 | 🐛 12,659 | 🌐 Rust | 📅 2026-12-03
+### [Rust](https://github.com/rust-lang/rust) ⭐ 122,794 | 🐛 12,903 | 🌐 Rust | 📅 2027-01-02
 
 ***
 
 * [**elmesque** - An attempt at porting Elm's incredibly useful, purely functional std graphics modules](https://github.com/mitchmindtree/elmesque) ⭐ 146 | 🐛 10 | 🌐 Rust | 📅 2015-12-22
 
-### [Julia](https://github.com/JuliaLang/julia) ⭐ 49,317 | 🐛 4,383 | 🌐 Julia | 📅 2026-12-03
+### [Julia](https://github.com/JuliaLang/julia) ⭐ 49,359 | 🐛 4,193 | 🌐 Julia | 📅 2027-01-02
 
 ***
 
 * [**Lazy.jl** - Functional programming for Julia](https://github.com/one-more-minute/Lazy.jl) ⭐ 487 | 🐛 46 | 🌐 Julia | 📅 2021-06-01
 * [**FunctionalCollections.jl** - Functional and persistent data structures for Julia](https://github.com/JuliaLang/FunctionalCollections.jl) ⭐ 128 | 🐛 19 | 🌐 Julia | 📅 2025-11-24
 
-### [Go](https://github.com/golang/go) ⭐ 139,723 | 🐛 9,957 | 🌐 Go | 📅 2026-12-03
+### [Go](https://github.com/golang/go) ⭐ 138,840 | 🐛 10,455 | 🌐 Go | 📅 2026-12-31
 
 ***
 
-* [**go-linq** - .NET LINQ-like query methods for Go](https://github.com/ahmetalpbalkan/go-linq) ⭐ 3,789 | 🐛 2 | 🌐 Go | 📅 2026-10-27
+* [**go-linq** - .NET LINQ-like query methods for Go](https://github.com/ahmetalpbalkan/go-linq) ⭐ 3,790 | 🐛 5 | 🌐 Go | 📅 2026-12-07
 * [**The Oden Programming Language** - Oden is an experimental, statically typed, functional programming language, built for the Go ecosystem](https://oden-lang.org/)
 
 ### [Haskell](https://www.haskell.org)
 
 ***
 
-* [**futhark** - A data-parallel functional programming language](https://github.com/HIPERFIT/futhark) ⭐ 2,821 | 🐛 70 | 🌐 Haskell | 📅 2026-12-03
-* [**ghcvm** - A Haskell to JVM compiler that supports GHC Haskell](https://github.com/rahulmutt/ghcvm) ⭐ 2,638 | 🐛 242 | 🌐 Haskell | 📅 2022-07-31
-* [**reflex** - Practical Functional Reactive Programming](https://github.com/reflex-frp/reflex) ⭐ 1,118 | 🐛 88 | 🌐 Haskell | 📅 2026-12-01
+* [**futhark** - A data-parallel functional programming language](https://github.com/HIPERFIT/futhark) ⭐ 2,848 | 🐛 67 | 🌐 Haskell | 📅 2027-01-01
+* [**ghcvm** - A Haskell to JVM compiler that supports GHC Haskell](https://github.com/rahulmutt/ghcvm) ⭐ 2,640 | 🐛 242 | 🌐 Haskell | 📅 2022-07-31
+* [**reflex** - Practical Functional Reactive Programming](https://github.com/reflex-frp/reflex) ⭐ 1,116 | 🐛 92 | 🌐 Haskell | 📅 2026-12-26
 * [**ivorylang** - is an eDSL for safe systems programming. You can think of Ivory as a safer C, embedded in Haskell](http://ivorylang.org/index.html)
 
-### [Elixir](https://github.com/elixir-lang/elixir) ⭐ 26,834 | 🐛 20 | 🌐 Elixir | 📅 2026-12-02
+### [Elixir](https://github.com/elixir-lang/elixir) ⭐ 26,841 | 🐛 21 | 🌐 Elixir | 📅 2027-01-02
 
 ***
 
@@ -1048,24 +1048,24 @@
 
 ***
 
-* [**lfe** - Lisp Flavoured Erlang (LFE)](https://github.com/rvirding/lfe) ⭐ 2,462 | 🐛 31 | 🌐 Erlang | 📅 2026-11-29
+* [**lfe** - Lisp Flavoured Erlang (LFE)](https://github.com/rvirding/lfe) ⭐ 2,470 | 🐛 31 | 🌐 Erlang | 📅 2026-11-29
 
 ### [OCaml](https://ocaml.org/)
 
 ***
 
-* [**bucklescript** - A backend for the OCaml compiler which emits JavaScript](https://github.com/bloomberg/bucklescript) ⭐ 7,491 | 🐛 206 | 🌐 OCaml | 📅 2026-12-03
+* [**bucklescript** - A backend for the OCaml compiler which emits JavaScript](https://github.com/bloomberg/bucklescript) ⭐ 7,496 | 🐛 199 | 🌐 OCaml | 📅 2027-01-02
 
 ### [Racket](https://racket-lang.org/)
 
 ***
 
-* [**hackett** - (Very) WIP implementation of a Haskell 98-like Lisp in Racket](https://github.com/lexi-lambda/hackett) ⭐ 1,203 | 🐛 36 | 🌐 Racket | 📅 2024-04-14
+* [**hackett** - (Very) WIP implementation of a Haskell 98-like Lisp in Racket](https://github.com/lexi-lambda/hackett) ⭐ 1,205 | 🐛 36 | 🌐 Racket | 📅 2024-04-14
 
 ## Languages
 
-* [Koka](https://github.com/koka-lang/koka) ⭐ 4,143 | 🐛 319 | 🌐 Koka | 📅 2026-12-02 - A function-oriented language with effect inference
-* [Agda](https://github.com/agda/agda) ⭐ 2,985 | 🐛 1,058 | 🌐 Haskell | 📅 2026-12-02 - A dependently typed functional programming language
+* [Koka](https://github.com/koka-lang/koka) ⭐ 4,181 | 🐛 336 | 🌐 Koka | 📅 2026-12-31 - A function-oriented language with effect inference
+* [Agda](https://github.com/agda/agda) ⭐ 3,025 | 🐛 1,037 | 🌐 Haskell | 📅 2027-01-02 - A dependently typed functional programming language
 * [Ditto](https://github.com/ditto/ditto) ⭐ 179 | 🐛 0 | 🌐 Haskell | 📅 2018-07-12 - A super kawaii dependently typed language for you!
 * [Lean](https://leanprover.github.io/) - Lean is a functional programming language that makes it easy to write correct and maintainable code.
 * [Pyret](http://www.pyret.org/) - A programming language designed to serve as an outstanding choice for programming education while exploring the confluence of scripting and functional programming
@@ -1077,4 +1077,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._

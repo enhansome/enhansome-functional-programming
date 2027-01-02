@@ -16,10 +16,10 @@
             "language": "Elixir",
             "license": "MIT",
             "last_commit": "2025-10-12T18:06:13Z",
-            "open_issues": 46,
+            "open_issues": 60,
             "owner": "h4cc",
             "repo": "awesome-elixir",
-            "stars": 13164,
+            "stars": 13154,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -37,10 +37,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2024-09-20T08:21:10Z",
-            "open_issues": 14,
+            "open_issues": 17,
             "owner": "lauris",
             "repo": "awesome-scala",
-            "stars": 9272,
+            "stars": 9276,
             "topics": [
               "awesome",
               "awesome-list",
@@ -63,11 +63,11 @@
             "id": 35763170,
             "language": null,
             "license": null,
-            "last_commit": "2026-07-21T04:46:24Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-09T22:35:07Z",
+            "open_issues": 5,
             "owner": "sporto",
             "repo": "awesome-elm",
-            "stars": 3697,
+            "stars": 3698,
             "topics": [
               "awesome",
               "awesome-list",
@@ -94,10 +94,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-08-03T08:39:39Z",
-            "open_issues": 17,
+            "open_issues": 20,
             "owner": "krispo",
             "repo": "awesome-haskell",
-            "stars": 3274,
+            "stars": 3275,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -115,10 +115,10 @@
             "language": "Clojure",
             "license": null,
             "last_commit": "2026-11-27T09:13:01Z",
-            "open_issues": 0,
+            "open_issues": 4,
             "owner": "razum2um",
             "repo": "awesome-clojure",
-            "stars": 2854,
+            "stars": 2858,
             "topics": [
               "awesome-list",
               "clojure",
@@ -140,7 +140,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-30T18:00:02Z",
-            "open_issues": 8,
+            "open_issues": 10,
             "owner": "sfermigier",
             "repo": "awesome-functional-python",
             "stars": 2566,
@@ -164,11 +164,11 @@
             "id": 69236015,
             "language": "F#",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-07T15:40:11Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-25T16:21:09Z",
+            "open_issues": 9,
             "owner": "fsprojects",
             "repo": "awesome-fsharp",
-            "stars": 1443,
+            "stars": 1445,
             "topics": [
               "awesome",
               "awesome-list",
@@ -216,11 +216,11 @@
             "id": 40622605,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-21T15:35:17Z",
+            "last_commit": "2026-12-25T15:07:53Z",
             "open_issues": 0,
             "owner": "uhub",
             "repo": "awesome-haskell",
-            "stars": 477,
+            "stars": 479,
             "topics": [
               "awesome",
               "awesome-list",
@@ -244,11 +244,11 @@
             "id": 41132461,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-15T14:56:56Z",
+            "last_commit": "2026-12-19T13:31:12Z",
             "open_issues": 0,
             "owner": "uhub",
             "repo": "awesome-coq",
-            "stars": 236,
+            "stars": 237,
             "topics": [
               "awesome",
               "awesome-list",
@@ -281,10 +281,10 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2024-09-17T06:18:40Z",
-            "open_issues": 92,
+            "open_issues": 97,
             "owner": "MostlyAdequate",
             "repo": "mostly-adequate-guide",
-            "stars": 23815,
+            "stars": 23800,
             "topics": [
               "functional-programming",
               "javascript",
@@ -310,7 +310,7 @@
             "open_issues": 27,
             "owner": "getify",
             "repo": "Functional-Light-JS",
-            "stars": 16716,
+            "stars": 16714,
             "topics": [
               "book",
               "education",
@@ -391,7 +391,7 @@
             "open_issues": 2,
             "owner": "getify",
             "repo": "You-Dont-Know-JS",
-            "stars": 184848,
+            "stars": 184809,
             "topics": [
               "async",
               "book",
@@ -422,11 +422,11 @@
             "id": 31168578,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-10-04T05:28:31Z",
-            "open_issues": 28,
+            "last_commit": "2027-01-01T05:29:52Z",
+            "open_issues": 26,
             "owner": "hemanth",
             "repo": "functional-programming-jargon",
-            "stars": 18748,
+            "stars": 18761,
             "topics": [
               "awesome-list",
               "education",
@@ -472,10 +472,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-01-15T19:55:47Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "stoeffel",
             "repo": "awesome-fp-js",
-            "stars": 6033,
+            "stars": 6034,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -496,7 +496,7 @@
             "open_issues": 129,
             "owner": "fpinscala",
             "repo": "fpinscala",
-            "stars": 5884,
+            "stars": 5890,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -513,11 +513,11 @@
             "id": 28814210,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-12-02T13:09:29Z",
+            "last_commit": "2026-12-27T05:48:24Z",
             "open_issues": 22,
             "owner": "sdiehl",
             "repo": "write-you-a-haskell",
-            "stars": 3496,
+            "stars": 3509,
             "topics": [
               "compiler",
               "haskell",
@@ -542,10 +542,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-08-03T08:39:39Z",
-            "open_issues": 17,
+            "open_issues": 20,
             "owner": "krispo",
             "repo": "awesome-haskell",
-            "stars": 3274,
+            "stars": 3275,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -566,7 +566,7 @@
             "open_issues": 9,
             "owner": "caiorss",
             "repo": "Functional-Programming",
-            "stars": 2690,
+            "stars": 2691,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -587,7 +587,7 @@
             "open_issues": 10,
             "owner": "sharkdp",
             "repo": "cube-composer",
-            "stars": 2056,
+            "stars": 2060,
             "topics": [
               "browser-game",
               "functional-programming",
@@ -657,7 +657,7 @@
             "open_issues": 9,
             "owner": "sgaurav",
             "repo": "understanding-es6",
-            "stars": 1113,
+            "stars": 1112,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -678,7 +678,7 @@
             "open_issues": 2,
             "owner": "izdi",
             "repo": "elm-cheat-sheet",
-            "stars": 948,
+            "stars": 949,
             "topics": [
               "cheatsheet",
               "education",
@@ -706,7 +706,7 @@
             "open_issues": 22,
             "owner": "viskell",
             "repo": "viskell",
-            "stars": 677,
+            "stars": 676,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -748,7 +748,7 @@
             "open_issues": 5,
             "owner": "luijar",
             "repo": "functional-programming-js",
-            "stars": 482,
+            "stars": 481,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -769,7 +769,7 @@
             "open_issues": 1,
             "owner": "jkup",
             "repo": "functional-javascript",
-            "stars": 395,
+            "stars": 396,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -790,7 +790,7 @@
             "open_issues": 4,
             "owner": "bahmutov",
             "repo": "javascript-journey",
-            "stars": 331,
+            "stars": 330,
             "topics": [
               "example",
               "javascript",
@@ -836,7 +836,7 @@
             "open_issues": 2,
             "owner": "js-functional",
             "repo": "js-funcional",
-            "stars": 253,
+            "stars": 252,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -878,7 +878,7 @@
             "open_issues": 0,
             "owner": "mietek",
             "repo": "total-fp",
-            "stars": 192,
+            "stars": 193,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -899,7 +899,7 @@
             "open_issues": 0,
             "owner": "namin",
             "repo": "dot",
-            "stars": 165,
+            "stars": 164,
             "topics": [
               "coq",
               "dafny",
@@ -927,7 +927,7 @@
             "open_issues": 3,
             "owner": "augustss",
             "repo": "djinn",
-            "stars": 153,
+            "stars": 152,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -948,7 +948,28 @@
             "open_issues": 1,
             "owner": "degoes-consulting",
             "repo": "lambdaconf-2015",
-            "stars": 90,
+            "stars": 89,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:12:00.938Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Collection of examples on places where Elm is different to Haskell",
+          "description": "eeue56/haskell-to-elm",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 40450119,
+            "language": null,
+            "license": "BSD-3-Clause",
+            "last_commit": "2017-02-05T22:53:46Z",
+            "open_issues": 0,
+            "owner": "eeue56",
+            "repo": "haskell-to-elm",
+            "stars": 67,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -970,27 +991,6 @@
             "owner": "samuelgruetter",
             "repo": "dot-calculus",
             "stars": 67,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:12:00.938Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Collection of examples on places where Elm is different to Haskell",
-          "description": "eeue56/haskell-to-elm",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 40450119,
-            "language": null,
-            "license": "BSD-3-Clause",
-            "last_commit": "2017-02-05T22:53:46Z",
-            "open_issues": 0,
-            "owner": "eeue56",
-            "repo": "haskell-to-elm",
-            "stars": 66,
             "topics": []
           },
           "first_seen": "2026-08-28T20:12:00.938Z"
@@ -1210,10 +1210,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-12-01T16:00:54Z",
-                "open_issues": 52,
+                "open_issues": 56,
                 "owner": "caolan",
                 "repo": "async",
-                "stars": 28122,
+                "stars": 28104,
                 "topics": [
                   "async",
                   "callbacks",
@@ -1238,7 +1238,7 @@
                 "open_issues": 37,
                 "owner": "fantasyland",
                 "repo": "fantasy-land",
-                "stars": 10246,
+                "stars": 10242,
                 "topics": [
                   "fantasy-land",
                   "functional",
@@ -1264,7 +1264,7 @@
                 "open_issues": 0,
                 "owner": "este",
                 "repo": "este",
-                "stars": 5320,
+                "stars": 5315,
                 "topics": [
                   "graphql",
                   "nextjs",
@@ -1290,10 +1290,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2024-06-13T16:23:08Z",
-                "open_issues": 96,
+                "open_issues": 98,
                 "owner": "andrewplummer",
                 "repo": "Sugar",
-                "stars": 4500,
+                "stars": 4497,
                 "topics": [
                   "javascript",
                   "native-objects",
@@ -1344,7 +1344,7 @@
                 "open_issues": 12,
                 "owner": "fluture-js",
                 "repo": "Fluture",
-                "stars": 2489,
+                "stars": 2487,
                 "topics": [
                   "algebraic-data-types",
                   "async",
@@ -1419,7 +1419,7 @@
                 "open_issues": 19,
                 "owner": "mihaifm",
                 "repo": "linq",
-                "stars": 1724,
+                "stars": 1723,
                 "topics": [
                   "javascript",
                   "linq"
@@ -1461,7 +1461,7 @@
                 "language": "TypeScript",
                 "license": "ISC",
                 "last_commit": "2025-12-16T09:02:32Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "gigobyte",
                 "repo": "purify",
                 "stars": 1603,
@@ -1498,7 +1498,7 @@
                 "open_issues": 19,
                 "owner": "cognitect-labs",
                 "repo": "transducers-js",
-                "stars": 1597,
+                "stars": 1595,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -1656,7 +1656,7 @@
                 "open_issues": 0,
                 "owner": "winterbe",
                 "repo": "streamjs",
-                "stars": 851,
+                "stars": 850,
                 "topics": [
                   "javascript",
                   "stream",
@@ -1703,7 +1703,7 @@
                 "open_issues": 11,
                 "owner": "fantasyland",
                 "repo": "static-land",
-                "stars": 776,
+                "stars": 775,
                 "topics": [
                   "adt",
                   "algebra",
@@ -1736,7 +1736,7 @@
                 "open_issues": 2,
                 "owner": "bevacqua",
                 "repo": "contra",
-                "stars": 774,
+                "stars": 772,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -1804,7 +1804,7 @@
                 "open_issues": 2,
                 "owner": "nullobject",
                 "repo": "fkit",
-                "stars": 579,
+                "stars": 578,
                 "topics": [
                   "fp",
                   "functional",
@@ -2147,7 +2147,7 @@
                 "open_issues": 3,
                 "owner": "sanctuary-js",
                 "repo": "sanctuary-type-classes",
-                "stars": 237,
+                "stars": 236,
                 "topics": [
                   "fantasy-land",
                   "sanctuary"
@@ -2234,7 +2234,7 @@
                 "open_issues": 4,
                 "owner": "ramda",
                 "repo": "ramda-lens",
-                "stars": 183,
+                "stars": 184,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -2282,7 +2282,7 @@
                 "open_issues": 1,
                 "owner": "pelotom",
                 "repo": "burrido",
-                "stars": 179,
+                "stars": 180,
                 "topics": [
                   "monad",
                   "notation",
@@ -2307,7 +2307,7 @@
                 "open_issues": 7,
                 "owner": "DrBoolean",
                 "repo": "freeky",
-                "stars": 176,
+                "stars": 175,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -2370,7 +2370,7 @@
                 "open_issues": 1,
                 "owner": "pelotom",
                 "repo": "immutagen",
-                "stars": 127,
+                "stars": 128,
                 "topics": [
                   "generator",
                   "immutable"
@@ -2552,7 +2552,7 @@
                 "open_issues": 1,
                 "owner": "flunc",
                 "repo": "optics",
-                "stars": 87,
+                "stars": 86,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -2839,7 +2839,7 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-18T12:54:59Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "appium",
                 "repo": "asyncbox",
                 "stars": 27,
@@ -3569,7 +3569,7 @@
             "open_issues": 174,
             "owner": "gkz",
             "repo": "LiveScript",
-            "stars": 2374,
+            "stars": 2373,
             "topics": []
           },
           "title": "Livescript",
@@ -3593,7 +3593,7 @@
                 "open_issues": 44,
                 "owner": "Frege",
                 "repo": "frege",
-                "stars": 3713,
+                "stars": 3718,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -3614,7 +3614,7 @@
                 "open_issues": 32,
                 "owner": "functionaljava",
                 "repo": "functionaljava",
-                "stars": 1619,
+                "stars": 1621,
                 "topics": [
                   "algebra",
                   "algebraic-data-types",
@@ -3724,20 +3724,20 @@
             {
               "node_type": "item",
               "title": "jank - A statically typed functional programming language",
-              "description": "jank-lang/jank",
+              "description": "clojurenative/clojurenative",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "jank is the native Clojure dialect with seamless C++ interop.",
+                "description": "ClojureNative is the native Clojure dialect on LLVM with seamless C++ interop.",
                 "homepage": "https://jank-lang.org",
                 "id": 21428070,
                 "language": "C++",
                 "license": "MPL-2.0",
-                "last_commit": "2026-12-01T19:32:00Z",
-                "open_issues": 94,
-                "owner": "jank-lang",
-                "repo": "jank",
-                "stars": 3419,
+                "last_commit": "2027-01-01T22:32:31Z",
+                "open_issues": 102,
+                "owner": "clojurenative",
+                "repo": "clojurenative",
+                "stars": 3498,
                 "topics": [
                   "clojure",
                   "compiler",
@@ -3765,11 +3765,11 @@
                 "id": 35055585,
                 "language": "Emacs Lisp",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-16T21:15:25Z",
+                "last_commit": "2026-12-04T03:53:35Z",
                 "open_issues": 0,
                 "owner": "LuxLang",
                 "repo": "lux",
-                "stars": 1750,
+                "stars": 1754,
                 "topics": [
                   "clojure",
                   "functional-languages",
@@ -3820,11 +3820,11 @@
             "id": 747512,
             "language": "Java",
             "license": null,
-            "last_commit": "2026-12-02T18:40:47Z",
+            "last_commit": "2026-12-30T20:41:09Z",
             "open_issues": 0,
             "owner": "clojure",
             "repo": "clojure",
-            "stars": 10994,
+            "stars": 11017,
             "topics": []
           },
           "title": "Clojure/ClojureScript",
@@ -3845,10 +3845,10 @@
                 "language": "Clojure",
                 "license": "MIT",
                 "last_commit": "2026-05-05T15:55:07Z",
-                "open_issues": 23,
+                "open_issues": 22,
                 "owner": "day8",
                 "repo": "re-frame",
-                "stars": 5544,
+                "stars": 5543,
                 "topics": [
                   "clojurescript",
                   "re-frame",
@@ -3869,11 +3869,11 @@
             "id": 2080922,
             "language": "Clojure",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-30T21:38:17Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-30T22:45:31Z",
+            "open_issues": 9,
             "owner": "clojure",
             "repo": "clojurescript",
-            "stars": 9392,
+            "stars": 9397,
             "topics": []
           },
           "title": "ClojureScript",
@@ -3893,11 +3893,11 @@
                 "id": 474633,
                 "language": "Scala",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-03T00:31:34Z",
-                "open_issues": 158,
+                "last_commit": "2026-12-31T08:19:38Z",
+                "open_issues": 160,
                 "owner": "scalaz",
                 "repo": "scalaz",
-                "stars": 4671,
+                "stars": 4668,
                 "topics": [
                   "functional-programming",
                   "scala",
@@ -3954,7 +3954,7 @@
                 "open_issues": 0,
                 "owner": "mpilquist",
                 "repo": "Structures",
-                "stars": 180,
+                "stars": 179,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -4011,11 +4011,11 @@
             "id": 2888818,
             "language": "Scala",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T05:59:29Z",
+            "last_commit": "2026-12-24T10:44:56Z",
             "open_issues": 49,
             "owner": "scala",
             "repo": "scala",
-            "stars": 14546,
+            "stars": 14507,
             "topics": [
               "functional-programming",
               "jvm-languages",
@@ -4047,7 +4047,7 @@
                 "open_issues": 11,
                 "owner": "MarioAriasC",
                 "repo": "funKTionale",
-                "stars": 913,
+                "stars": 912,
                 "topics": [
                   "functional-programming",
                   "kotlin"
@@ -4113,11 +4113,11 @@
             "id": 3432266,
             "language": "Kotlin",
             "license": null,
-            "last_commit": "2026-12-03T10:10:12Z",
-            "open_issues": 563,
+            "last_commit": "2027-01-01T16:26:16Z",
+            "open_issues": 605,
             "owner": "JetBrains",
             "repo": "kotlin",
-            "stars": 53752,
+            "stars": 53761,
             "topics": [
               "compiler",
               "gradle-plugin",
@@ -4147,8 +4147,8 @@
                 "id": 13643523,
                 "language": "F#",
                 "license": "Apache-2.0",
-                "last_commit": "2026-08-12T08:52:07Z",
-                "open_issues": 69,
+                "last_commit": "2026-12-27T21:24:38Z",
+                "open_issues": 75,
                 "owner": "fsprojects",
                 "repo": "FSharpPlus",
                 "stars": 943,
@@ -4180,7 +4180,7 @@
                 "open_issues": 10,
                 "owner": "fsprojects",
                 "repo": "FSharpx.Extras",
-                "stars": 697,
+                "stars": 698,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -4394,7 +4394,7 @@
             "open_issues": 1,
             "owner": "fsharp",
             "repo": "fsharp",
-            "stars": 2154,
+            "stars": 2152,
             "topics": []
           },
           "title": "F#",
@@ -4418,7 +4418,7 @@
                 "open_issues": 19,
                 "owner": "louthy",
                 "repo": "language-ext",
-                "stars": 7085,
+                "stars": 7088,
                 "topics": [
                   "ad-hoc-polymorphism",
                   "applicative",
@@ -4543,11 +4543,11 @@
             "id": 29078997,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-12-02T23:13:06Z",
-            "open_issues": 6854,
+            "last_commit": "2026-12-31T02:07:58Z",
+            "open_issues": 6896,
             "owner": "dotnet",
             "repo": "roslyn",
-            "stars": 20806,
+            "stars": 20826,
             "topics": [
               "csharp",
               "hacktoberfest",
@@ -4577,7 +4577,7 @@
                 "open_issues": 10,
                 "owner": "thoughtbot",
                 "repo": "Argo",
-                "stars": 3464,
+                "stars": 3462,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -4598,7 +4598,7 @@
                 "open_issues": 12,
                 "owner": "typelift",
                 "repo": "Swiftz",
-                "stars": 3313,
+                "stars": 3312,
                 "topics": [
                   "functional-programming",
                   "swift"
@@ -4622,7 +4622,7 @@
                 "open_issues": 8,
                 "owner": "JensRavens",
                 "repo": "Interstellar",
-                "stars": 1076,
+                "stars": 1075,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -4799,10 +4799,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-07T04:15:32Z",
-                "open_issues": 159,
+                "open_issues": 179,
                 "owner": "pytoolz",
                 "repo": "toolz",
-                "stars": 5162,
+                "stars": 5168,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -4819,11 +4819,11 @@
                 "id": 6198326,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-10-26T08:13:55Z",
-                "open_issues": 29,
+                "last_commit": "2026-12-09T06:52:56Z",
+                "open_issues": 57,
                 "owner": "Suor",
                 "repo": "funcy",
-                "stars": 3508,
+                "stars": 3509,
                 "topics": [
                   "functional-programming",
                   "python",
@@ -4848,7 +4848,7 @@
                 "open_issues": 33,
                 "owner": "kachayev",
                 "repo": "fn.py",
-                "stars": 3364,
+                "stars": 3363,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -4928,7 +4928,7 @@
                 "open_issues": 16,
                 "owner": "lstrojny",
                 "repo": "functional-php",
-                "stars": 1979,
+                "stars": 1977,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -4949,7 +4949,7 @@
                 "open_issues": 3,
                 "owner": "TimeToogo",
                 "repo": "Pinq",
-                "stars": 459,
+                "stars": 458,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -4970,7 +4970,7 @@
                 "open_issues": 13,
                 "owner": "Athari",
                 "repo": "YaLinqo",
-                "stars": 449,
+                "stars": 448,
                 "topics": [
                   "collection",
                   "functional",
@@ -5055,7 +5055,7 @@
                 "open_issues": 6,
                 "owner": "akanehara",
                 "repo": "ginq",
-                "stars": 190,
+                "stars": 189,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -5095,11 +5095,11 @@
             "id": 1903522,
             "language": "C",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-03T10:09:54Z",
-            "open_issues": 2501,
+            "last_commit": "2027-01-01T16:31:06Z",
+            "open_issues": 2615,
             "owner": "php",
             "repo": "php-src",
-            "stars": 41890,
+            "stars": 42063,
             "topics": []
           },
           "title": "PHP",
@@ -5138,11 +5138,11 @@
             "id": 724712,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-03T09:52:28Z",
-            "open_issues": 12659,
+            "last_commit": "2027-01-02T13:41:51Z",
+            "open_issues": 12903,
             "owner": "rust-lang",
             "repo": "rust",
-            "stars": 122560,
+            "stars": 122794,
             "topics": [
               "compiler",
               "language",
@@ -5206,11 +5206,11 @@
             "id": 1644196,
             "language": "Julia",
             "license": "MIT",
-            "last_commit": "2026-12-03T05:07:56Z",
-            "open_issues": 4383,
+            "last_commit": "2027-01-02T15:14:48Z",
+            "open_issues": 4193,
             "owner": "JuliaLang",
             "repo": "julia",
-            "stars": 49317,
+            "stars": 49359,
             "topics": [
               "hacktoberfest",
               "hpc",
@@ -5241,11 +5241,11 @@
                 "id": 15300997,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-27T02:10:01Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-07T16:06:03Z",
+                "open_issues": 5,
                 "owner": "ahmetb",
                 "repo": "go-linq",
-                "stars": 3789,
+                "stars": 3790,
                 "topics": [
                   "generic-functions",
                   "go",
@@ -5264,11 +5264,11 @@
             "id": 23096959,
             "language": "Go",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-03T03:19:45Z",
-            "open_issues": 9957,
+            "last_commit": "2026-12-31T02:25:52Z",
+            "open_issues": 10455,
             "owner": "golang",
             "repo": "go",
-            "stars": 139723,
+            "stars": 138840,
             "topics": [
               "go",
               "golang",
@@ -5293,11 +5293,11 @@
                 "id": 7960131,
                 "language": "Haskell",
                 "license": "ISC",
-                "last_commit": "2026-12-03T09:33:44Z",
-                "open_issues": 70,
+                "last_commit": "2027-01-01T22:32:12Z",
+                "open_issues": 67,
                 "owner": "diku-dk",
                 "repo": "futhark",
-                "stars": 2821,
+                "stars": 2848,
                 "topics": [
                   "boom",
                   "compiler",
@@ -5329,7 +5329,7 @@
                 "open_issues": 242,
                 "owner": "typelead",
                 "repo": "eta",
-                "stars": 2638,
+                "stars": 2640,
                 "topics": [
                   "eta",
                   "functional-programming",
@@ -5351,11 +5351,11 @@
                 "id": 26408057,
                 "language": "Haskell",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T08:35:59Z",
-                "open_issues": 88,
+                "last_commit": "2026-12-26T11:25:17Z",
+                "open_issues": 92,
                 "owner": "reflex-frp",
                 "repo": "reflex",
-                "stars": 1118,
+                "stars": 1116,
                 "topics": [
                   "frp",
                   "functional-reactive-programming",
@@ -5382,11 +5382,11 @@
             "id": 1234714,
             "language": "Elixir",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T21:33:16Z",
-            "open_issues": 20,
+            "last_commit": "2027-01-02T13:09:59Z",
+            "open_issues": 21,
             "owner": "elixir-lang",
             "repo": "elixir",
-            "stars": 26834,
+            "stars": 26841,
             "topics": []
           },
           "title": "Elixir",
@@ -5410,7 +5410,7 @@
                 "open_issues": 31,
                 "owner": "lfe",
                 "repo": "lfe",
-                "stars": 2462,
+                "stars": 2470,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:12:00.938Z"
@@ -5434,11 +5434,11 @@
                 "id": 49159983,
                 "language": "OCaml",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-03T06:57:13Z",
-                "open_issues": 206,
+                "last_commit": "2027-01-02T13:32:06Z",
+                "open_issues": 199,
                 "owner": "rescript-lang",
                 "repo": "rescript",
-                "stars": 7491,
+                "stars": 7496,
                 "topics": [
                   "altjs",
                   "compiler",
@@ -5471,7 +5471,7 @@
                 "open_issues": 36,
                 "owner": "lexi-lambda",
                 "repo": "hackett",
-                "stars": 1203,
+                "stars": 1205,
                 "topics": [
                   "racket"
                 ]
@@ -5501,11 +5501,11 @@
             "id": 75982258,
             "language": "Koka",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T05:09:35Z",
-            "open_issues": 319,
+            "last_commit": "2026-12-31T18:44:45Z",
+            "open_issues": 336,
             "owner": "koka-lang",
             "repo": "koka",
-            "stars": 4143,
+            "stars": 4181,
             "topics": [
               "algebraic-effects",
               "effect-handlers",
@@ -5528,11 +5528,11 @@
             "id": 40411471,
             "language": "Haskell",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T19:42:34Z",
-            "open_issues": 1058,
+            "last_commit": "2027-01-02T08:39:59Z",
+            "open_issues": 1037,
             "owner": "agda",
             "repo": "agda",
-            "stars": 2985,
+            "stars": 3025,
             "topics": [
               "agda",
               "dependent-types",
@@ -5574,7 +5574,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T10:13:05.109Z",
+    "last_updated": "2027-01-02T15:20:03.484Z",
     "original_repository_info": {
       "archived": false,
       "description": "Yet another resource for collecting articles, videos etc. regarding functional programming",
@@ -5586,7 +5586,7 @@
       "open_issues": 13,
       "owner": "xgrommx",
       "repo": "awesome-functional-programming",
-      "stars": 3534,
+      "stars": 3531,
       "topics": [
         "awesome-functional-programming",
         "awesome-list",
